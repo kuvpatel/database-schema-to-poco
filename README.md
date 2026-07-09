@@ -2,7 +2,7 @@
 
 A RESTful ASP.NET Core Web API built using **Clean Architecture**, **Entity Framework Core**, and **SQL Server**. The API demonstrates a layered architecture using the **Controller → Service → Repository** pattern and provides CRUD operations for Customers and Orders.
 
-The main purpose of this code is to demonstrate how EF Power Tools can be used to autogenerate entities and dbcontext from an existing SQL Server database.
+The main purpose of this code is to demonstrate how **EF Power Tools** can be used to autogenerate entities and dbcontext from an existing SQL Server database.
 
 ---
 
