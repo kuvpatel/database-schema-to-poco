@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="src/Schema-to-POCO.Api/Schema-to-POCO.Api.csproj" Id="163c1f9f-6551-4df6-96d2-22984e862fd9" />
+  <Project Path="src/Schema-to-POCO.SqlServer.Application/Schema-to-POCO.Application.csproj" Id="844b109a-b7e7-4eb6-ab8f-6dd6279677ab" />
+  <Project Path="src/Schema-to-POCO.SqlServer.Domain/Schema-to-POCO.SqlServer.Domain.csproj" Id="5f92fd98-9d5c-4981-b7a3-b9d91623b9a2" />
+  <Project Path="src/Schema-to-POCO.SqlServer.Infrastructure/Schema-to-POCO.Infrastructure.csproj" Id="17acb9da-ba5b-48de-a234-370a2207fcc8" />
+</Solution>

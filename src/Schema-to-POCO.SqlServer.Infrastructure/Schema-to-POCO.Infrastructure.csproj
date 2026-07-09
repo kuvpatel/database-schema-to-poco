@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <RootNamespace>Schema_to_POCO.SqlServer.Infrastructure</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.17" />
+    <PackageReference Include="Microsoft.Extensions.Options" Version="9.0.17" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Schema-to-POCO.SqlServer.Application\Schema-to-POCO.Application.csproj" />
+    <ProjectReference Include="..\Schema-to-POCO.SqlServer.Domain\Schema-to-POCO.SqlServer.Domain.csproj" />
+  </ItemGroup>
+
+</Project>
