@@ -326,8 +326,6 @@ OrderRepository
 - JWT Authentication
 - Role-based Authorization
 - Paging and Filtering
-- Product CRUD
-- Category CRUD
 - Unit Tests
 - Integration Tests
 - Docker Support

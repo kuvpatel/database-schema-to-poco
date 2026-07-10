@@ -69,7 +69,5 @@ namespace Schema_to_POCO.SqlServer.Infrastructure.Persistence.Repositories
         {
             return await _context.Orders.AnyAsync(o => o.CustomerId == customerId, cancellationToken);
         }
-
     }
-
 }

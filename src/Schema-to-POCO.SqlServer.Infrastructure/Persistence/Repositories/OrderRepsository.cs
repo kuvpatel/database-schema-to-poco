@@ -9,7 +9,6 @@ namespace Schema_to_POCO.Infrastructure.Persistence.Repositories
 {
     public class OrderRepository : IOrderRepository
     {
-
         private readonly dbContext _context;
 
         public OrderRepository(IOptions<AppSettings> appsettings, dbContext context)
