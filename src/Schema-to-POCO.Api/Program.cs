@@ -17,6 +17,18 @@ builder.Services.AddApplication();
 builder.Services.AddInfrastructure();
 builder.Services.Configure<AppSettings>(builder.Configuration.GetSection("ApiSettings"));
 
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("AllowReact",
+        policy =>
+        {
+            policy.WithOrigins("http://localhost:5173")
+                  .AllowAnyHeader()
+                  .AllowAnyMethod();
+        });
+});
+
+
 builder.Services.AddDbContext<dbContext>((serviceProvider, options) =>
 {
 var settings = serviceProvider
@@ -41,6 +53,8 @@ app.UseSwaggerUI();
 }
 
 app.UseHttpsRedirection();
+
+app.UseCors("AllowReact");
 
 app.UseAuthentication();
 

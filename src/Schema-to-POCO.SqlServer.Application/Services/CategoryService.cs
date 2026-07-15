@@ -14,8 +14,7 @@ public class CategoryService : ICategoryService
         _categoryRepository = categoryRepository;
     }
 
-    public async Task<IReadOnlyList<CategoryResponse>> GetAllAsync(
-        CancellationToken cancellationToken = default)
+    public async Task<IReadOnlyList<CategoryResponse>> GetAllAsync(CancellationToken cancellationToken = default)
     {
         var categories = await _categoryRepository.GetAllAsync(cancellationToken);
 
@@ -24,9 +23,7 @@ public class CategoryService : ICategoryService
             .ToList();
     }
 
-    public async Task<CategoryResponse> GetByIdAsync(
-        int categoryId,
-        CancellationToken cancellationToken = default)
+    public async Task<CategoryResponse> GetByIdAsync(int categoryId, CancellationToken cancellationToken = default)
     {
         var category = await _categoryRepository.GetByIdAsync(
             categoryId,
@@ -40,11 +37,8 @@ public class CategoryService : ICategoryService
         return MapToResponse(category);
     }
 
-    public async Task<CategoryResponse> CreateAsync(
-        CategoryRequest request,
-        CancellationToken cancellationToken = default)
+    public async Task<CategoryResponse> CreateAsync(CategoryRequest request, CancellationToken cancellationToken = default)
     {
-
         if (await _categoryRepository.NameExistsAsync(
         request.CategoryName,
         cancellationToken))
@@ -52,7 +46,6 @@ public class CategoryService : ICategoryService
             throw new ConflictException(
                 $"Category '{request.CategoryName}' already exists.");
         }
-
 
         var category = new Category
         {
@@ -66,12 +59,8 @@ public class CategoryService : ICategoryService
         return MapToResponse(createdCategory);
     }
 
-    public async Task UpdateAsync(
-        int categoryId,
-        CategoryRequest request,
-        CancellationToken cancellationToken = default)
+    public async Task UpdateAsync(int categoryId, CategoryRequest request, CancellationToken cancellationToken = default)
     {
-
         if (await _categoryRepository.NameExistsAsync(
         request.CategoryName,
         cancellationToken))
@@ -96,9 +85,7 @@ public class CategoryService : ICategoryService
             cancellationToken);
     }
 
-    public async Task DeleteAsync(
-        int categoryId,
-        CancellationToken cancellationToken = default)
+    public async Task DeleteAsync(int categoryId, CancellationToken cancellationToken = default)
     {
         if (!await _categoryRepository.ExistsAsync(
             categoryId,

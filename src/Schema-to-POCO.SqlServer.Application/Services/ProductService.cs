@@ -126,6 +126,8 @@ namespace Schema_to_POCO.Application.Services
             product.ProductName = request.ProductName;
             product.Price = request.Price;
             product.CategoryId = request.CategoryId;
+            product.StockQty = request.StockQty;
+            product.Image = request.Image;
 
             await _productRepository.UpdateAsync(product, cancellationToken);
         }

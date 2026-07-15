@@ -1,7 +1,6 @@
 ﻿
 using System.ComponentModel.DataAnnotations;
 
-
 namespace Schema_to_POCO.Application.DTOs.Product
 {
     public class ProductRequest
@@ -15,5 +14,10 @@ namespace Schema_to_POCO.Application.DTOs.Product
 
         [Range(0.01, 100000)]
         public decimal Price { get; set; }
+
+        [Required]
+        public int StockQty { get; set; }
+
+        public string Image { get; set; }
     }
 }

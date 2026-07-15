@@ -13,7 +13,10 @@ namespace Schema_to_POCO.Application.Mapper
                 ProductName = product.ProductName,
                 CategoryId = product.CategoryId,
                 CategoryName = product.Category?.CategoryName ?? string.Empty,
-                Price = product.Price
+                Price = product.Price,
+                Image = product.Image,
+                StockQty = product.StockQty 
+
             };
         }
 
@@ -23,7 +26,9 @@ namespace Schema_to_POCO.Application.Mapper
             {
                 ProductName = product.ProductName,
                 CategoryId = product.CategoryId,
-                Price = product.Price
+                Price = product.Price,
+                Image = product.Image,
+                StockQty = product.StockQty
             };
         }
     }

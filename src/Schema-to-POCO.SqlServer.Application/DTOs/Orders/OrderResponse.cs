@@ -1,7 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-
+﻿
 namespace Schema_to_POCO.Application.DTOs.Orders
 {
     public class OrderResponse

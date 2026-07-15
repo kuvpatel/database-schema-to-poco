@@ -21,6 +21,7 @@ namespace Schema_to_POCO.Infrastructure.Persistence.Repositories
             return await _context.Orders
                 .Include(o => o.OrderItems)
                     .ThenInclude(i => i.Product)
+                .Include(o => o.Customer)
                 .AsNoTracking()
                 .FirstOrDefaultAsync(
                     o => o.OrderId == orderId,

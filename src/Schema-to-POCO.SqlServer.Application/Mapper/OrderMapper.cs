@@ -1,5 +1,4 @@
-﻿
-using Schema_to_POCO.Application.DTOs.Orders;
+﻿using Schema_to_POCO.Application.DTOs.Orders;
 using Schema_to_POCO.SqlServer.Domain.Entities;
 
 namespace Schema_to_POCO.SqlServer.Application.Mapper
@@ -12,6 +11,7 @@ namespace Schema_to_POCO.SqlServer.Application.Mapper
             {
                 OrderId = order.OrderId,
                 CustomerId = order.CustomerId,
+                CustomerName = order.Customer.FirstName + " " + order.Customer.LastName ,
                 OrderDate = order.OrderDate,
                 TotalAmount = order.TotalAmount,
                 Items = order.OrderItems.Select(i => new OrderItemResponse

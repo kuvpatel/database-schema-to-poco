@@ -58,6 +58,10 @@ namespace Schema_to_POCO.SqlServer.Application.Services
 
             order = await _orderRepository.CreateAsync(order, cancellationToken);
 
+            order = await _orderRepository.GetByIdAsync(
+                order.OrderId,
+                cancellationToken);
+            
             var orderResponse = OrderMapper.Map(order);
 
             return orderResponse;

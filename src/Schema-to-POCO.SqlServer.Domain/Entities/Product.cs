@@ -15,6 +15,10 @@ public partial class Product
 
     public decimal Price { get; set; }
 
+    public int StockQty { get; set; }
+
+    public string Image { get; set; }
+
     public virtual Category Category { get; set; }
 
     public virtual ICollection<OrderItem> OrderItems { get; set; } = new List<OrderItem>();

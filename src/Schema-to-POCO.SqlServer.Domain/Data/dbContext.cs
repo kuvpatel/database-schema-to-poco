@@ -142,6 +142,10 @@ public partial class dbContext : DbContext
 
             entity.Property(e => e.ProductId).HasColumnName("product_id");
             entity.Property(e => e.CategoryId).HasColumnName("category_id");
+            entity.Property(e => e.Image)
+                .HasMaxLength(100)
+                .IsUnicode(false)
+                .HasColumnName("image");
             entity.Property(e => e.Price)
                 .HasColumnType("decimal(10, 2)")
                 .HasColumnName("price");
@@ -150,6 +154,9 @@ public partial class dbContext : DbContext
                 .HasMaxLength(100)
                 .IsUnicode(false)
                 .HasColumnName("product_name");
+            entity.Property(e => e.StockQty)
+                .HasAnnotation("Relational:DefaultConstraintName", "DF_products_stock_qty")
+                .HasColumnName("stock_qty");
 
             entity.HasOne(d => d.Category).WithMany(p => p.Products)
                 .HasForeignKey(d => d.CategoryId)

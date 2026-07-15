@@ -1,6 +1,4 @@
-﻿
-
-using Microsoft.EntityFrameworkCore;
+﻿using Microsoft.EntityFrameworkCore;
 using Schema_to_POCO.Application.Interfaces;
 using Schema_to_POCO.SqlServer.Domain.Data;
 using Schema_to_POCO.SqlServer.Domain.Entities;
